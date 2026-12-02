@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es" id="htmlRoot">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-es="Política de Privacidad - Bienestar Mañanero" data-en="Privacy Policy - Bienestar Mañanero">Política de Privacidad - Bienestar Mañanero</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        gobRed: '#9f2241',
+                        gobGold: '#bc955c',
+                        gobDark: '#1b1c1b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .scalable { font-size: var(--base-font-size, 1rem); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans scalable transition-all duration-200">
+
+    <!-- Header -->
+    <header class="bg-gobDark text-white py-2 px-4 shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center text-sm gap-2">
+            <div class="flex items-center space-x-2 bg-slate-800 px-3 py-1 rounded-lg">
+                <span class="text-xs text-slate-300" data-es="Tamaño de letra:" data-en="Font size:">Tamaño de letra:</span>
+                <button onclick="changeFontSize(-1)" class="px-2 py-0.5 bg-slate-700 hover:bg-slate-600 rounded text-xs font-bold">A-</button>
+                <button onclick="resetFontSize()" class="px-2 py-0.5 bg-slate-700 hover:bg-slate-600 rounded text-xs font-bold">Normal</button>
+                <button onclick="changeFontSize(1)" class="px-2 py-0.5 bg-gobGold text-gobDark hover:bg-yellow-600 rounded text-xs font-bold">A+</button>
+            </div>
+            <div class="flex items-center space-x-3">
+                <button onclick="setLanguage('es')" id="btnEs" class="font-bold px-2 py-1 rounded bg-gobRed text-white text-xs">ES</button>
+                <button onclick="setLanguage('en')" id="btnEn" class="font-medium px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <main class="max-w-4xl mx-auto py-16 px-4 space-y-8">
+        <a href="index.html" class="inline-flex items-center text-gobRed font-semibold hover:underline">&larr; <span data-es="Volver al Inicio" data-en="Back to Home">Volver al Inicio</span></a>
+
+        <h1 class="text-3xl md:text-4xl font-extrabold font-heading text-slate-900" data-es="Política de Privacidad - Bienestar Mañanero" data-en="Privacy Policy - Bienestar Mañanero">Política de Privacidad - Bienestar Mañanero</h1>
+        <p class="text-sm text-slate-500 font-semibold" data-es="Última actualización: 23 de Marzo de 2026" data-en="Last updated: March 23, 2026">Última actualización: 23 de Marzo de 2026</p>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 space-y-6 text-slate-700 leading-relaxed">
+            <p data-es="Bienestar Mañanero (en adelante, &quot;la Aplicación&quot;) es una aplicación desarrollada por Diego Torres Barragán (en adelante, &quot;el Desarrollador&quot;). Esta política describe cómo se maneja la información en nuestra aplicación móvil." data-en="Bienestar Mañanero (hereinafter, &quot;the Application&quot;) is an application developed by Diego Torres Barragán (hereinafter, &quot;the Developer&quot;). This policy describes how information is handled in our mobile application.">
+                Bienestar Mañanero (en adelante, "la Aplicación") es una aplicación desarrollada por Diego Torres Barragán (en adelante, "el Desarrollador"). Esta política describe cómo se maneja la información en nuestra aplicación móvil.
+            </p>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="1. Información que recolectamos y su uso" data-en="1. Information We Collect and Its Use">1. Información que recolectamos y su uso</h2>
+            <p data-es="La Aplicación está diseñada para ser utilizada con un alto grado de privacidad. No requerimos que los usuarios creen una cuenta, ni recolectamos nombres, correos electrónicos o números de teléfono de forma activa." data-en="The Application is designed to be used with a high degree of privacy. We do not require users to create an account, nor do we actively collect names, email addresses, or phone numbers.">
+                La Aplicación está diseñada para ser utilizada con un alto grado de privacidad. No requerimos que los usuarios creen una cuenta, ni recolectamos nombres, correos electrónicos o números de teléfono de forma activa.
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li>
+                    <strong data-es="Búsqueda por Voz:" data-en="Voice Search:">Búsqueda por Voz:</strong>
+                    <span data-es="La Aplicación solicita acceso al micrófono para la función de búsqueda por voz. El audio se procesa a través del motor de reconocimiento de voz de Google para convertirlo en texto. No grabamos, almacenamos ni compartimos sus archivos de audio." data-en="The Application requests microphone access for the voice search feature. Audio is processed through Google's speech recognition engine to convert it to text. We do not record, store, or share your audio files.">La Aplicación solicita acceso al micrófono para la función de búsqueda por voz. El audio se procesa a través del motor de reconocimiento de voz de Google para convertirlo en texto. No grabamos, almacenamos ni compartimos sus archivos de audio.</span>
+                </li>
+                <li>
+                    <strong data-es="Almacenamiento Local (SharedPreferences):" data-en="Local Storage (SharedPreferences):">Almacenamiento Local (SharedPreferences):</strong>
+                    <span data-es="Guardamos localmente en su dispositivo sus preferencias de tamaño de letra, su lista de videos favoritos y sus estadísticas de logros (medallas y rachas). Esta información no sale de su dispositivo." data-en="We store locally on your device your font size preferences, list of favorite videos, and achievement stats (medals and streaks). This information never leaves your device.">Guardamos localmente en su dispositivo sus preferencias de tamaño de letra, su lista de videos favoritos y sus estadísticas de logros (medallas y rachas). Esta información no sale de su dispositivo.</span>
+                </li>
+            </ul>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="2. Servicios de Terceros" data-en="2. Third-Party Services">2. Servicios de Terceros</h2>
+            <p data-es="Para funcionar correctamente, la Aplicación utiliza servicios de terceros que tienen sus propias políticas de privacidad:" data-en="To function correctly, the Application uses third-party services that have their own privacy policies:">
+                Para funcionar correctamente, la Aplicación utiliza servicios de terceros que tienen sus propias políticas de privacidad:
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li>
+                    <strong data-es="YouTube API Services:" data-en="YouTube API Services:">YouTube API Services:</strong>
+                    <span data-es="La Aplicación utiliza las APIs de YouTube para mostrar contenido de video. Al utilizar esta aplicación, usted acepta quedar vinculado por los Términos de servicio de YouTube y la Política de privacidad de Google. No accedemos a su información privada de cuenta de Google/YouTube." data-en="The Application uses YouTube APIs to display video content. By using this application, you agree to be bound by the YouTube Terms of Service and Google Privacy Policy. We do not access your private Google/YouTube account information.">La Aplicación utiliza las APIs de YouTube para mostrar contenido de video. Al utilizar esta aplicación, usted acepta quedar vinculado por los Términos de servicio de YouTube y la Política de privacidad de Google. No accedemos a su información privada de cuenta de Google/YouTube.</span>
+                </li>
+                <li>
+                    <strong data-es="Google AdMob:" data-en="Google AdMob:">Google AdMob:</strong>
+                    <span data-es="Utilizamos Google AdMob para mostrar anuncios. AdMob puede utilizar identificadores de publicidad para personalizar los anuncios según sus intereses. Puede consultar su política aquí: Cómo utiliza Google los datos cuando utilizas las aplicaciones de nuestros partners." data-en="We use Google AdMob to display ads. AdMob may use advertising identifiers to personalize ads according to your interests. You can check their policy at: How Google uses data when you use our partners' apps.">Utilizamos Google AdMob para mostrar anuncios. AdMob puede utilizar identificadores de publicidad para personalizar los anuncios según sus intereses. Puede consultar su política aquí: Cómo utiliza Google los datos cuando utilizas las aplicaciones de nuestros partners.</span>
+                </li>
+            </ul>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="3. Permisos Sensibles" data-en="3. Sensitive Permissions">3. Permisos Sensibles</h2>
+            <ul class="list-disc pl-6 space-y-2">
+                <li>
+                    <strong data-es="Micrófono:" data-en="Microphone:">Micrófono:</strong>
+                    <span data-es="Se utiliza exclusivamente para la función de búsqueda por voz solicitada por el usuario." data-en="Used exclusively for the voice search feature requested by the user.">Se utiliza exclusivamente para la función de búsqueda por voz solicitada por el usuario.</span>
+                </li>
+                <li>
+                    <strong data-es="Notificaciones:" data-en="Notifications:">Notificaciones:</strong>
+                    <span data-es="Se utiliza para enviarle recordatorios diarios sobre las transmisiones, únicamente si usted activa esta opción en los Ajustes." data-en="Used to send daily reminders about broadcasts, only if you enable this option in Settings.">Se utiliza para enviarle recordatorios diarios sobre las transmisiones, únicamente si usted activa esta opción en los Ajustes.</span>
+                </li>
+                <li>
+                    <strong data-es="Alarmas Exactas:" data-en="Exact Alarms:">Alarmas Exactas:</strong>
+                    <span data-es="Se requiere para que los recordatorios funcionen puntualmente a las 8:00 AM de lunes a viernes." data-en="Required for reminders to work promptly at 8:00 AM from Monday to Friday.">Se requiere para que los recordatorios funcionen puntualmente a las 8:00 AM de lunes a viernes.</span>
+                </li>
+            </ul>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="4. Seguridad de los Datos" data-en="4. Data Security">4. Seguridad de los Datos</h2>
+            <p data-es="Nos comprometemos a proteger su información. Dado que la mayoría de los datos se gestionan de forma local en el dispositivo del usuario, la seguridad de los mismos depende en gran medida de la seguridad de su propio terminal." data-en="We are committed to protecting your information. Since most data is managed locally on the user's device, its security largely depends on the security of your own device.">
+                Nos comprometemos a proteger su información. Dado que la mayoría de los datos se gestionan de forma local en el dispositivo del usuario, la seguridad de los mismos depende en gran medida de la seguridad de su propio terminal.
+            </p>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="5. Privacidad de Menores" data-en="5. Children's Privacy">5. Privacidad de Menores</h2>
+            <p data-es="La Aplicación no recolecta intencionadamente información de identificación personal de niños menores de 13 años. Si usted es padre o tutor y sabe que su hijo nos ha proporcionado datos, contáctenos." data-en="The Application does not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and know that your child has provided us with data, please contact us.">
+                La Aplicación no recolecta intencionadamente información de identificación personal de niños menores de 13 años. Si usted es padre o tutor y sabe que su hijo nos ha proporcionado datos, contáctenos.
+            </p>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="6. Cambios en esta Política" data-en="6. Changes to This Policy">6. Cambios en esta Política</h2>
+            <p data-es="Podemos actualizar nuestra Política de Privacidad de vez en cuando. Se le notificará de cualquier cambio mediante la publicación de la nueva política en esta página o dentro de la Aplicación." data-en="We may update our Privacy Policy from time to time. You will be notified of any changes by posting the new policy on this page or within the Application.">
+                Podemos actualizar nuestra Política de Privacidad de vez en cuando. Se le notificará de cualquier cambio mediante la publicación de la nueva política en esta página o dentro de la Aplicación.
+            </p>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="7. Contacto" data-en="7. Contact">7. Contacto</h2>
+            <p data-es="Si tiene preguntas o sugerencias sobre esta Política de Privacidad, no dude en contactarme en:" data-en="If you have questions or suggestions about this Privacy Policy, feel free to contact me at:">
+                Si tiene preguntas o sugerencias sobre esta Política de Privacidad, no dude en contactarme en:
+            </p>
+            <p><strong>Correo electrónico / Email:</strong> spidermxone@gmail.com</p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gobDark text-slate-400 py-8 px-4 mt-16 text-center text-sm">
+        <p>&copy; 2025 Bienestar Mañanero. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

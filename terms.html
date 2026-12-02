@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es" id="htmlRoot">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-es="Términos y Condiciones de Uso - Bienestar Mañanero" data-en="Terms and Conditions of Use - Bienestar Mañanero">Términos y Condiciones de Uso - Bienestar Mañanero</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        gobRed: '#9f2241',
+                        gobGold: '#bc955c',
+                        gobDark: '#1b1c1b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .scalable { font-size: var(--base-font-size, 1rem); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans scalable transition-all duration-200">
+
+    <!-- Header -->
+    <header class="bg-gobDark text-white py-2 px-4 shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center text-sm gap-2">
+            <div class="flex items-center space-x-2 bg-slate-800 px-3 py-1 rounded-lg">
+                <span class="text-xs text-slate-300" data-es="Tamaño de letra:" data-en="Font size:">Tamaño de letra:</span>
+                <button onclick="changeFontSize(-1)" class="px-2 py-0.5 bg-slate-700 hover:bg-slate-600 rounded text-xs font-bold">A-</button>
+                <button onclick="resetFontSize()" class="px-2 py-0.5 bg-slate-700 hover:bg-slate-600 rounded text-xs font-bold">Normal</button>
+                <button onclick="changeFontSize(1)" class="px-2 py-0.5 bg-gobGold text-gobDark hover:bg-yellow-600 rounded text-xs font-bold">A+</button>
+            </div>
+            <div class="flex items-center space-x-3">
+                <button onclick="setLanguage('es')" id="btnEs" class="font-bold px-2 py-1 rounded bg-gobRed text-white text-xs">ES</button>
+                <button onclick="setLanguage('en')" id="btnEn" class="font-medium px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <main class="max-w-4xl mx-auto py-16 px-4 space-y-8">
+        <a href="index.html" class="inline-flex items-center text-gobRed font-semibold hover:underline">&larr; <span data-es="Volver al Inicio" data-en="Back to Home">Volver al Inicio</span></a>
+
+        <h1 class="text-3xl md:text-4xl font-extrabold font-heading text-slate-900" data-es="Términos y Condiciones de Uso" data-en="Terms and Conditions of Use">Términos y Condiciones de Uso</h1>
+        <p class="text-sm text-slate-500 font-semibold" data-es="Última actualización: 23 de Marzo de 2026" data-en="Last updated: March 23, 2026">Última actualización: 23 de Marzo de 2026</p>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 space-y-6 text-slate-700 leading-relaxed">
+            <p data-es="Bienvenido a Bienestar Mañanero. Estos Términos y Condiciones regulan el acceso y uso de nuestra aplicación móvil desarrollada por Diego Torres Barragán (en adelante, &quot;el Desarrollador&quot;). Al descargar, instalar o utilizar la aplicación, usted (en adelante, &quot;el Usuario&quot;) acepta de manera expresa y sin reservas estos términos." data-en="Welcome to Bienestar Mañanero. These Terms and Conditions govern access to and use of our mobile application developed by Diego Torres Barragán (hereinafter, &quot;the Developer&quot;). By downloading, installing, or using the application, you (hereinafter, &quot;the User&quot;) expressly and unreservedly accept these terms.">
+                Bienvenido a Bienestar Mañanero. Estos Términos y Condiciones regulan el acceso y uso de nuestra aplicación móvil desarrollada por Diego Torres Barragán (en adelante, "el Desarrollador"). Al descargar, instalar o utilizar la aplicación, usted (en adelante, "el Usuario") acepta de manera expresa y sin reservas estos términos. Si no está de acuerdo con ellos, debe abstenerse de utilizar la aplicación y desinstalarla inmediatamente.
+            </p>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="1. Naturaleza de la Aplicación y Carácter Informativo" data-en="1. Nature of the Application and Informative Character">1. Naturaleza de la Aplicación y Carácter Informativo</h2>
+            <p data-es="Bienestar Mañanero es una herramienta tecnológica independiente diseñada exclusivamente con fines informativos, de consulta de transmisiones públicas, calendarios y localización de sucursales. La Aplicación recopila, organiza y facilita el acceso a contenidos públicos mediante APIs oficiales (como YouTube), sin constituir un canal oficial gubernamental exclusivo a menos que se indique expresamente lo contrario." data-en="Bienestar Mañanero is an independent technological tool designed exclusively for informational purposes, consultation of public broadcasts, calendars, and branch locations. The Application collects, organizes, and facilitates access to public content via official APIs (such as YouTube), without constituting an exclusive official government channel unless expressly stated otherwise.">
+                Bienestar Mañanero es una herramienta tecnológica independiente diseñada exclusivamente con fines informativos, de consulta de transmisiones públicas, calendarios y localización de sucursales. La Aplicación recopila, organiza y facilita el acceso a contenidos públicos mediante APIs oficiales (como YouTube), sin constituir un canal oficial gubernamental exclusivo a menos que se indique expresamente lo contrario.
+            </p>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="2. Exención de Responsabilidad y Garantías (Uso Bajo Su Propio Riesgo)" data-en="2. Disclaimer of Warranties and Liability (Use at Your Own Risk)">2. Exención de Responsabilidad y Garantías (Uso Bajo Su Propio Riesgo)</h2>
+            <p data-es="La Aplicación se proporciona 'tal cual' y 'según disponibilidad', sin garantías de ningún tipo, ya sean expresas o implícitas. El Desarrollador no garantiza que la Aplicación esté libre de errores, interrupciones o fallos técnicos, ni que la información provista por terceros (como horarios de transmisiones o cambios en calendarios) sea exacta o esté actualizada en todo momento." data-en="The Application is provided 'as is' and 'as available', without warranties of any kind, either express or implied. The Developer does not guarantee that the Application will be error-free, uninterrupted, or free of technical failures, nor that information provided by third parties (such as broadcast schedules or calendar changes) will be accurate or up to date at all times.">
+                La Aplicación se proporciona "tal cual" y "según disponibilidad", sin garantías de ningún tipo, ya sean expresas o implícitas. El Desarrollador no garantiza que la Aplicación esté libre de errores, interrupciones o fallos técnicos, ni que la información provista por terceros (como horarios de transmisiones o cambios en calendarios) sea exacta o esté actualizada en todo momento.
+            </p>
+            <p data-es="El Desarrollador no asume ninguna responsabilidad por daños directos, indirectos, incidentales o consecuentes derivados del uso o la imposibilidad de uso de la Aplicación, pérdida de datos locales, fallos en la conexión a internet, o acciones tomadas por el Usuario basadas en la información mostrada." data-en="The Developer assumes no liability for direct, indirect, incidental, or consequential damages resulting from the use or inability to use the Application, loss of local data, internet connection failures, or actions taken by the User based on the information displayed.">
+                El Desarrollador no asume ninguna responsabilidad por daños directos, indirectos, incidentales o consecuentes derivados del uso o la imposibilidad de uso de la Aplicación, pérdida de datos locales, fallos en la conexión a internet, o acciones tomadas por el Usuario basadas en la información mostrada.
+            </p>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="3. Servicios de Terceros y Anuncios (Google AdMob y YouTube)" data-en="3. Third-Party Services and Ads (Google AdMob and YouTube)">3. Servicios de Terceros y Anuncios (Google AdMob y YouTube)</h2>
+            <p data-es="La Aplicación integra servicios externos para su funcionamiento y sostenibilidad financiera:" data-en="The Application integrates external services for its operation and financial sustainability:">
+                La Aplicación integra servicios externos para su funcionamiento y sostenibilidad financiera:
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li data-es="Google AdMob: Se muestran anuncios publicitarios gestionados por Google. El Desarrollador no controla el contenido de dichos anuncios ni es responsable de las interacciones del Usuario con los anunciantes." data-en="Google AdMob: Advertising managed by Google is displayed. The Developer does not control the content of such ads nor is responsible for the User's interactions with advertisers.">Google AdMob: Se muestran anuncios publicitarios gestionados por Google. El Desarrollador no controla el contenido de dichos anuncios ni es responsable de las interacciones del Usuario con los anunciantes.</li>
+                <li data-es="YouTube API Services: Los videos reproducidos se rigen por los Términos de Servicio de YouTube (Google). El Usuario acepta atenerse a dichos términos al visualizar contenido multimedia dentro de la Aplicación." data-en="YouTube API Services: Played videos are governed by YouTube Terms of Service (Google). The User agrees to abide by such terms when viewing multimedia content within the Application.">YouTube API Services: Los videos reproducidos se rigen por los Términos de Servicio de YouTube (Google). El Usuario acepta atenerse a dichos términos al visualizar contenido multimedia dentro de la Aplicación.</li>
+            </ul>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="4. Propiedad Intelectual" data-en="4. Intellectual Property">4. Propiedad Intelectual</h2>
+            <p data-es="El código fuente, diseño de interfaz, logotipos y estructura de la Aplicación son propiedad exclusiva del Desarrollador (Diego Torres Barragán), protegidos por las leyes de propiedad intelectual. Los contenidos de video y transmisiones pertenecen a sus respectivos autores y canales oficiales de origen." data-en="The source code, interface design, logos, and structure of the Application are the exclusive property of the Developer (Diego Torres Barragán), protected by intellectual property laws. Video content and broadcasts belong to their respective authors and official origin channels.">
+                El código fuente, diseño de interfaz, logotipos y estructura de la Aplicación son propiedad exclusiva del Desarrollador (Diego Torres Barragán), protegidos por las leyes de propiedad intelectual. Los contenidos de video y transmisiones pertenecen a sus respectivos autores y canales oficiales de origen. Queda estrictamente prohibida la ingeniería inversa, descompilación o alteración no autorizada de la Aplicación.
+            </p>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="5. Modificaciones de los Términos" data-en="5. Changes to the Terms">5. Modificaciones de los Términos</h2>
+            <p data-es="El Desarrollador se reserva el derecho absoluto de modificar, actualizar o reemplazar estos Términos y Condiciones en cualquier momento. Es responsabilidad del Usuario revisar periódicamente esta página para estar al tanto de cualquier cambio. El uso continuo de la Aplicación constituirá la aceptación de los nuevos términos." data-en="The Developer reserves the absolute right to modify, update, or replace these Terms and Conditions at any time. It is the User's responsibility to periodically review this page to be aware of any changes. Continued use of the Application will constitute acceptance of the new terms.">
+                El Desarrollador se reserva el derecho absoluto de modificar, actualizar o reemplazar estos Términos y Condiciones en cualquier momento. Es responsabilidad del Usuario revisar periódicamente esta página para estar al tanto de cualquier cambio. El uso continuo de la Aplicación constituirá la aceptación de los nuevos términos.
+            </p>
+
+            <h2 class="text-xl font-bold font-heading text-slate-900" data-es="6. Contacto y Soporte" data-en="6. Contact and Support">6. Contacto y Soporte</h2>
+            <p data-es="Para cualquier duda, aclaración o reporte relacionado con estos Términos y Condiciones, puede contactar directamente al Desarrollador en:" data-en="For any questions, clarification, or reports related to these Terms and Conditions, you can contact the Developer directly at:">
+                Para cualquier duda, aclaración o reporte relacionado con estos Términos y Condiciones, puede contactar directamente al Desarrollador en:
+            </p>
+            <p><strong>Correo electrónico / Email:</strong> spidermxone@gmail.com</p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gobDark text-slate-400 py-8 px-4 mt-16 text-center text-sm">
+        <p>&copy; 2025 Bienestar Mañanero. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
